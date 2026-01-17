@@ -1,0 +1,14 @@
+{% extends 'master/base.html' %}
+
+{% block body %}
+  <div class="container">
+    {% include "master/messages.html" %}
+    <h2>Wellcome Mr. {{user}} to Your Dashboard</h2>
+
+    <h3>User Name: {{request.user.username}}</h3>
+    <h3>Email: {{request.user.email}}</h3>
+    <h3>Student Name: {{request.user.student_name}}</h3>
+    <h3>Student ID: {{request.user.student_id}}</h3>
+    <h2><a href="{% url 'logout' %}">Logout</a></h2>
+  </div>
+{% endblock %}

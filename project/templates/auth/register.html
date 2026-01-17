@@ -1,0 +1,30 @@
+{% extends 'master/base.html' %}
+
+{% block body %}
+  <div class="container">
+    <form action="" method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+      <h2>Register</h2>
+      {% include "master/messages.html" %}
+      <label for="fname">User Name</label>
+      <input type="text" id="fname" name="username" placeholder="Your Username.." />
+
+      <label for="lname">Email</label>
+      <input type="text" id="lname" name="email" placeholder="Your Email.." />
+
+      <label for="lname">Password</label>
+      <input type="password" id="lname" name="password" placeholder="Your Password.." />
+
+      <label for="lname">Confirm Password</label>
+      <input type="password" id="lname" name="confirm_password" placeholder="Confirm Password.." />
+
+      <label for="lname">Student Name</label>
+      <input type="text" id="lname" name="student_name" placeholder="Student Name.." />
+
+      <label for="lname">Student ID</label>
+      <input type="text" id="lname" name="student_id" placeholder="Student ID.." />
+
+      <input type="submit" value="Register" />
+    </form>
+  </div>
+{% endblock %}
